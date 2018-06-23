@@ -79,3 +79,36 @@ Open the 'Options' dialog from Tools -> Options, and:
 * Set the UDP Port Number to: 55690
 
 Check this one carefully! If this setting is off, or the wrong port is set, you will not be able to upload packets to HabHub!
+
+### 2.2 - Configuring the Horus Binary Uploader
+Within the horusbinary directory (which you should have downloaded or git-cloned earlier), the file `user.cfg` should be modified to reflect the callsign you wish to use when uploading data to Habitat.
+Simply change the following section as appropriate:
+```
+[user]
+# Your callsign -  used when uploading to the HabHub Tracker.
+callsign = YOUR_CALL_HERE
+```
+Leave the other options in the configuration file at their defaults.
+
+Windows Users: This file uses Unix line-endings, so you will need to use Notepad++/Wordpad or similar to edit the file.
+
+## 3 - Operation
+### 3.1 - Starting FreeDV
+To start receiving telemetry with FreeDV, open up FreeDV, select 'HorusB' from the mode list at the right, and click 'Start'.
+![FreeDV running](https://github.com/projecthorus/horusbinary/raw/master/doc/4_freedv_running.png)
+A few points to note:
+* The bar-graph on the left of the screen shows received SNR, which will start updating once packets are being received. Packets can be reliable decoded with SNRs greater than -5 dB.
+* The raw binary telemetry packet is shown in the text-box at the bottom of the screen. This will update as telemetry is received.
+* The 'bits' field on the left of the window will increment as packets are received.
+
+A sample recording of MFSK telemetry can be downloaded [from here](http://rfhead.net/horus/mfsk_binary_continuous.wav). This can be played through FreeDV by going to Tools -> Start/Stop Play File - From Radio, selecting the downloaded sample, and pressing 'Start'.
+
+### 3.2 - Starting the Horus Binary uploader.
+The Horus Binary uploader can be started by simply running the python script:
+```
+$ python horusbinary.py
+```
+If you are using the Windows build, just run horusbinary.exe.
+
+Output will be similar to the following:
+![Horus Binary Uploader](https://github.com/projecthorus/horusbinary/raw/master/doc/5_uploader_running.png)
