@@ -102,7 +102,7 @@ A few points to note:
 * The 'bits' field on the left of the window will increment by 22 units as packets are received.
 * Unlike fl-digi, you do not need to select the signal in the waterfall. The MFSK demodulator will detect and lock-on to the signal automatically. 
 
-A sample recording of MFSK telemetry can be downloaded [from here](http://rfhead.net/horus/mfsk_binary_continuous.wav). This can be played through FreeDV by going to Tools -> Start/Stop Play File - From Radio, selecting the downloaded sample, and pressing 'Start'.
+A sample recording of MFSK telemetry can be downloaded [from here](http://rfhead.net/horus/mfsk_binary_continuous.wav). This can be played through FreeDV by going to `Tools -> Start/Stop Play File - From Radio`, selecting the downloaded sample, and pressing 'Start'.
 
 ### 3.2 - Starting the Horus Binary uploader.
 The Horus Binary uploader can be started by simply running the python script:
@@ -117,4 +117,9 @@ Output will be similar to the following:
 ## 4 - Troubleshooting
 This binary telemetry system is very new, and while we have performed a lot of testing, there may be bugs!
 
-If you have issues installing or running the software, please contact [David](mailto:david@rowetel.com] and [myself](mailto:vk5qi@rfhead.net)
+If you have issues installing or running the software, please contact [David](mailto:david@rowetel.com) and [myself](mailto:vk5qi@rfhead.net).
+
+If you encounter a situation where you can hear/see a clear signal, but it does not appear to be decoding, then please get an audio recording so we can figure out what went wrong. You can capture an audio recording within FreeDV by clicking `Tools -> Start/Stop Record File - From Radio`.
+
+Good luck!
+- David & Mark
