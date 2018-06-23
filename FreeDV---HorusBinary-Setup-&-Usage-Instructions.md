@@ -5,8 +5,8 @@ This page contains preliminary documentation for installing, configuring, and us
 
 This documentation is a counterpart to that contained within the main [README.md](https://github.com/projecthorus/horusbinary), and is targeted at users that may be new to the FreeDV application.
 
-## 1. Installation of FreeDV & Dependencies
-## 1.1 Installation of FreeDV
+## 1 - Installation of FreeDV & Dependencies
+## 1.1 - Installation of FreeDV
 The additions to FreeDV that allow decoding of the Horus Binary telemetry have only been in place since SVN revision 3709. At the time of writing this document, most released packages of FreeDV are older than this.
 
 There are a few options to obtaining the latest version of FreeDV:
@@ -17,6 +17,8 @@ Under Linux, your best bet is to compile FreeDV from source. There are good inst
 Under Windows, we have pre-built installers available:
 * 32-Bit Windows: http://www.rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win32_svn3709.exe
 * 64-Bit Windows: http://www.rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win64_svn3709.exe
+
+Download and install the version appropriate for your OS. It should work fine on Windows 7 through 10.
 
 ### OSX
 There are currently some bugs when running FreeDV under OSX which have not yet been resolved. Sorry :-(
@@ -35,6 +37,12 @@ Under OSX, Macports or Homebrew should be able to provide the above packages.
 
 If the python-pyqtgraph, python-crcmod and python-requests packages are not available via your package manager, you can try installing them via pip using `sudo pip install pyqtgraph crcmod requests`.
 
+Once these dependencies are downloaded, you can either clone this repository using git:
+```
+$ git clone https://github.com/projecthorus/horusbinary.git
+```
+or download a zip file of the repository [from here](https://github.com/projecthorus/horusbinary/archive/master.zip). 
+
 ### Windows
 _Note: There is a compiled (using 'pyinstaller') version of this script available as a zip file here: http://rfhead.net/horus/horusbinary_windows_20180623.zip
 You can just un-zip this and run horusbinary.exe from within the directory (after modifying the config file - see below)_
@@ -45,4 +53,21 @@ Once Anaconda is installed, grab the rest of the required dependencies by openin
 ```
 > pip install crcmod python-dateutil
 ```
+
+## 2 - Configuration
+### 2.1 - Configuring FreeDV
+FreeDV is normally used for two-way digital voice communication over HF. When using it for decoding the Horus MFSK telemetry, we only make use of the RX functions of the software.
+
+#### Audio Configuration
+First up, we need to tell FreeDV what audio interfaces we are going to use. We need one interface to receive the USB-demodulated audio with, and another for a 'monitor' output, so we can listen to the telemetry.
+
+First up, open FreeDV, and go to Tools -> Audio Config
+![Tools-Audio Config](https://github.com/projecthorus/horusbinary/raw/master/doc/1_audio_config.png)
+
+Within this dialog, we need to configure a 'From Radio' and 'To Speaker/Headphones' sound card:
+![Audio Configuration](https://github.com/projecthorus/horusbinary/raw/master/doc/2_audio_config_example.png)
+
+In the screenshot above, I'm using a 'VB-Cable' output so I can get audio from a SDR-receiver application, but you could also use a regular Line-In and use audio from a USB receiver. I've set the output to my computer's speakers.
+
+
 
