@@ -69,5 +69,13 @@ Within this dialog, we need to configure a 'From Radio' and 'To Speaker/Headphon
 
 In the screenshot above, I'm using a 'VB-Cable' output so I can get audio from a SDR-receiver application, but you could also use a regular Line-In and use audio from a USB receiver. I've set the output to my computer's speakers.
 
+The sample rates for both devices both need to be set the same (either 44100 or 48000 is fine), otherwise FreeDV will complain. Finally, in the 'Transmit' tab, set both the 'From Microphone' and 'To Radio' devices to 'none' (if they aren't set to this already).
 
+#### UDP Messaging Output
+FreeDV communicates with the `horusbinary.py` script via UDP messaging, which needs to be enabled.
+![UDP Settings](https://github.com/projecthorus/horusbinary/raw/master/doc/3_udp_out_setup.png)
+Open the 'Options' dialog from Tools -> Options, and:
+* Tick the 'Enable UDP Messages' checkbox.
+* Set the UDP Port Number to: 55690
 
+Check this one carefully! If this setting is off, or the wrong port is set, you will not be able to upload packets to HabHub!
