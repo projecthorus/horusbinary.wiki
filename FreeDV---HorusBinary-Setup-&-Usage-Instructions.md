@@ -99,7 +99,8 @@ To start receiving telemetry with FreeDV, open up FreeDV, select 'HorusB' from t
 A few points to note:
 * The bar-graph on the left of the screen shows received SNR, which will start updating once packets are being received. Packets can be reliable decoded with SNRs greater than -5 dB.
 * The raw binary telemetry packet is shown in the text-box at the bottom of the screen. This will update as telemetry is received.
-* The 'bits' field on the left of the window will increment as packets are received.
+* The 'bits' field on the left of the window will increment by 22 units as packets are received.
+* Unlike fl-digi, you do not need to select the signal in the waterfall. The MFSK demodulator will detect and lock-on to the signal automatically. 
 
 A sample recording of MFSK telemetry can be downloaded [from here](http://rfhead.net/horus/mfsk_binary_continuous.wav). This can be played through FreeDV by going to Tools -> Start/Stop Play File - From Radio, selecting the downloaded sample, and pressing 'Start'.
 
@@ -112,3 +113,8 @@ If you are using the Windows build, just run horusbinary.exe.
 
 Output will be similar to the following:
 ![Horus Binary Uploader](https://github.com/projecthorus/horusbinary/raw/master/doc/5_uploader_running.png)
+
+## 4 - Troubleshooting
+This binary telemetry system is very new, and while we have performed a lot of testing, there may be bugs!
+
+If you have issues installing or running the software, please contact [David](mailto:david@rowetel.com] and [myself](mailto:vk5qi@rfhead.net)
