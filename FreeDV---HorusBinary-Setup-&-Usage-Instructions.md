@@ -1,7 +1,7 @@
 # FreeDV + Horus Binary Setup & Usage Instructions
 **Mark Jessop 2018-06-23 <vk5qi@rfhead.net>**
 
-This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP).
+This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP). The first flight of this payload will be on [Horus 49](http://www.areg.org.au/archives/208327).
 
 This documentation is a counterpart to that contained within the main [README.md](https://github.com/projecthorus/horusbinary), and is targeted at users that may be new to the FreeDV application.
 
@@ -122,4 +122,3 @@ If you have issues installing or running the software, please contact [David](ma
 If you encounter a situation where you can hear/see a clear signal, but it does not appear to be decoding, then please get an audio recording so we can figure out what went wrong. You can capture an audio recording within FreeDV by clicking `Tools -> Start/Stop Record File - From Radio`.
 
 Good luck!
-- David & Mark
