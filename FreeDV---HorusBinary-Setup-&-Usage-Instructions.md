@@ -17,8 +17,8 @@ Under Linux, your best bet is to compile FreeDV from source. There are good inst
 
 ### Windows
 Under Windows, we have pre-built installers available:
-* 32-Bit Windows: http://rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win32_svn3770.exe
-* 64-Bit Windows: http://rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win64_svn3770.exe
+* 32-Bit Windows: http://rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win32_svn3710.exe
+* 64-Bit Windows: http://rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win64_svn3710.exe
 
 Download and install the version appropriate for your OS. It should work fine on Windows 7 through 10.
 
