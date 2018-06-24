@@ -16,11 +16,9 @@ There are a few options to obtaining the latest version of FreeDV:
 Under Linux, your best bet is to compile FreeDV from source. There are good instructions on how to do this available here: https://svn.code.sf.net/p/freetel/code/freedv-dev/README.txt
 
 ### Windows
-Under Windows, we have pre-built installers available:
-* 32-Bit Windows: http://rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win32_svn3710.exe
-* 64-Bit Windows: http://rowetel.com/downloads/freedv/FreeDV-1.3.0-devel-win64_svn3710.exe
+Under Windows, we have pre-built installers available here: http://rowetel.com/downloads/freedv/
 
-Download and install the version appropriate for your OS. It should work fine on Windows 7 through 10.
+Download the version with the highest SVN revision available, and with the architecture (win32/win64) appropriate to your system. It should work fine on Windows 7 through 10.
 
 ### OSX
 There are currently some bugs when running FreeDV under OSX which have not yet been resolved. Sorry :-(
