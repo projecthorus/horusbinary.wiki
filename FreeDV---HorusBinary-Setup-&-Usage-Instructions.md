@@ -104,6 +104,8 @@ A few points to note:
 
 A sample recording of MFSK telemetry can be downloaded [from here](http://rfhead.net/horus/mfsk_binary_continuous.wav). This can be played through FreeDV by going to `Tools -> Start/Stop Play File - From Radio`, selecting the downloaded sample, and pressing 'Start'.
 
+**Please do not test with this file during an ongoing flight!**
+
 ### 3.2 - Starting the Horus Binary uploader.
 The Horus Binary uploader can be started by simply running the python script:
 ```
