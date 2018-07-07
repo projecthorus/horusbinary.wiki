@@ -102,7 +102,7 @@ A few points to note:
 * The 'bits' field on the left of the window will increment by 22 units as packets are received.
 * Unlike fl-digi, you do not need to select the signal in the waterfall. The MFSK demodulator will detect and lock-on to the signal automatically. 
 
-A sample recording of MFSK telemetry can be downloaded [from here](http://rfhead.net/horus/mfsk_binary_continuous.wav). This can be played through FreeDV by going to `Tools -> Start/Stop Play File - From Radio`, selecting the downloaded sample, and pressing 'Start'.
+A sample recording of MFSK telemetry can be downloaded <TEMPORARILY REMOVED>. This can be played through FreeDV by going to `Tools -> Start/Stop Play File - From Radio`, selecting the downloaded sample, and pressing 'Start'.
 
 **Please do not test with this file during an ongoing flight!**
 
