@@ -1,5 +1,5 @@
 # FreeDV + Horus Binary Setup & Usage Instructions
-**Mark Jessop 2018-06-23 <vk5qi@rfhead.net>**
+**Mark Jessop 2018-07-14 <vk5qi@rfhead.net>**
 
 This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP). The first flight of this payload will be on [Horus 49](http://www.areg.org.au/archives/208327).
 
@@ -44,7 +44,7 @@ $ git clone https://github.com/projecthorus/horusbinary.git
 or download a zip file of the repository [from here](https://github.com/projecthorus/horusbinary/archive/master.zip). 
 
 ### Windows
-_Note: There is a compiled (using 'pyinstaller') version of this script available as a zip file here: http://rfhead.net/horus/horusbinary_windows_20180623.zip
+_Note: There is a compiled (using 'pyinstaller') version of this script available as a zip file here: http://rfhead.net/horus/horusbinary_20180714.zip
 You can just un-zip this and run horusbinary.exe from within the directory (after modifying the config file - see below)_
 
 Under Windows, the [Anaconda Python](https://www.anaconda.com/download/) distribution provides almost everything you need. Download and install the *Python 2.7* version of Anaconda. When installing make sure the 'Add Anaconda Python to system PATH' tickbox is checked, else the below commands will not work.
