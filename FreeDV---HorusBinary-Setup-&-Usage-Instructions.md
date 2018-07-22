@@ -128,8 +128,10 @@ This binary telemetry system is very new, and while we have performed a lot of t
 
 If you have issues installing or running the software, please contact [David](mailto:david@rowetel.com) and [myself](mailto:vk5qi@rfhead.net).
 
-The horusbinary uploader writes two log files, 'telemetry.log' and 'horusb_debug.log', which are useful to us for debugging purposes. It would be appreciated if listeners of Project Horus flights e-mail both these files through to David & Mark (see above) to help evaluate the performance of the new Horus Binary modem.
-
 If you encounter a situation where you can hear/see a clear signal, but it does not appear to be decoding, then please get an audio recording so we can figure out what went wrong. You can capture an audio recording within FreeDV by clicking `Tools -> Start/Stop Record File - From Radio`.
+
+### 4.1 - Debug Logs
+The horusbinary uploader writes two log files, 'telemetry.log' and 'horusb_debug.log', which are useful to us for debugging purposes. It would be appreciated if listeners of Project Horus flights e-mail both these files through to David & Mark (see above) after the flight to help evaluate the performance of the new Horus Binary modem.
+
 
 Good luck!
