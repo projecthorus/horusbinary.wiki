@@ -20,6 +20,7 @@ Download the version with the highest SVN revision available, and with the archi
 
 ### Linux
 Under Linux, your best bet is to compile FreeDV from source. There are good instructions on how to do this available here: https://svn.code.sf.net/p/freetel/code/freedv-dev/README.txt
+Note that the FreeDV versions that are in most distributions package repositories will not have the latest updates required to decode Horus Binary!
 
 ### OSX
 There are currently some bugs when running FreeDV under OSX which have not yet been resolved. Sorry :-(
