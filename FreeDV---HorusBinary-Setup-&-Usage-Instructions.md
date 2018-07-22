@@ -112,6 +112,7 @@ A few points to note:
 * The 'bits' field on the left of the window will increment by 22 units as packets are received.
 * Unlike fl-digi, you do not need to select the signal in the waterfall. The MFSK demodulator will detect and lock-on to the signal automatically. 
 
+**You now have a working decoder - Congratulations! Now we need to upload the received telemetry to the internet...**
 
 ### 3.2 - Starting the Horus Binary uploader.
 The Horus Binary uploader can be started by simply running the python script:
