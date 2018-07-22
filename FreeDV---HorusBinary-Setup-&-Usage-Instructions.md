@@ -124,6 +124,9 @@ If you are using the Windows build, just run horusbinary.exe.
 Output will be similar to the following:
 ![Horus Binary Uploader](https://github.com/projecthorus/horusbinary/raw/master/doc/5_uploader_running.png)
 
+You should now be able to view uploaded telemetry on the [HabHub Balloon Tracker](http://tracker.habhub.org).
+If you set your latitude/longitude in the configuration file, your station should show up on the map as a small antenna tower icon (this may take a few minutes to appear).
+
 ## 4 - Troubleshooting
 This binary telemetry system is very new, and while we have performed a lot of testing, there may be bugs!
 
