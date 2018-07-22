@@ -1,9 +1,9 @@
 # FreeDV + Horus Binary Setup & Usage Instructions
-**Mark Jessop 2018-07-14 <vk5qi@rfhead.net>**
+**Mark Jessop 2018-07-22 <vk5qi@rfhead.net>**
 
-This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP). The first flight of this payload will be on [Horus 49](http://www.areg.org.au/archives/208327).
+This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP). The first flight of this payload was on [Horus 49](http://www.areg.org.au/archives/208361), where it performed well. Further Project Horus flights will be using this mode as the primary telemetry downlink.
 
-For more detail on the modulation, refer to the main [horusbinary page](https://github.com/projecthorus/horusbinary), and David Rowe's [blog post](https://www.rowetel.com/?p=5906) on performance testing of the modem.
+For more detail on the modulation, refer to the main [horusbinary page](https://github.com/projecthorus/horusbinary), and David Rowe's [blog post](https://www.rowetel.com/?p=6225).
 
 This documentation is a counterpart to that contained within the main [README.md](https://github.com/projecthorus/horusbinary), and is targeted at users that may be new to the FreeDV application.
 
