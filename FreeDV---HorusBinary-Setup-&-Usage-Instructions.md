@@ -100,7 +100,9 @@ station_lon = 0.0
 radio_comment = Your Radio Description Here
 antenna_comment = Your Antenna Description Here
 ```
-Leave the other options in the configuration file at their defaults.
+
+**If you are not tracking a Project Horus launch, then you MUST change the `payload_callsign` option to something unique to your balloon launch. Please do not use the HORUSBINARY callsign for your own launches.**
+
 
 ## 3 - Operation
 ### 3.1 - Starting FreeDV
