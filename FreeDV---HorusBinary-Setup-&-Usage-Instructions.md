@@ -101,9 +101,6 @@ radio_comment = Your Radio Description Here
 antenna_comment = Your Antenna Description Here
 ```
 
-**If you are not tracking a Project Horus launch, then you MUST change the `payload_callsign` option to something unique to your balloon launch. Please do not use the HORUSBINARY callsign for your own launches.**
-
-
 ## 3 - Operation
 ### 3.1 - Starting FreeDV
 To start receiving telemetry with FreeDV, open up FreeDV, select 'HorusB' from the mode list at the right, and click 'Start'.
