@@ -31,8 +31,8 @@ While FreeDV will perform the demodulation of the MFSK telemetry, we still need 
 If your system already has Python, then you're most of the way to running this script! Otherwise, you will need to download a few things.
 
 ### Windows
-_Note: There is a compiled (using 'pyinstaller') version of this script available as a zip file here: http://rfhead.net/horus/horusbinary_20180808.zip
-You can just un-zip this and run horusbinary.exe from within the directory (after modifying the config file - see below)_
+_Note: There is a compiled (using 'pyinstaller') version of this script available as a zip file here: http://rfhead.net/horus/horusbinary_20181014.zip
+You can just un-zip this and run horusbinary.exe from within the directory (after modifying the config file - see below)._
 
 Under Windows, the [Anaconda Python](https://www.anaconda.com/download/) distribution provides almost everything you need. Download and install the *Python 2.7* version of Anaconda. When installing make sure the 'Add Anaconda Python to system PATH' tickbox is checked, else the below commands will not work.
 
