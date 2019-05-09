@@ -32,8 +32,7 @@ If your system already has Python, then you're most of the way to running this s
 
 ### Windows
 _Note: There is a compiled (using 'pyinstaller') version of this script for 64-bit Windows available as a zip file here: http://rfhead.net/horus/horusbinary_20190509.zip THIS WILL NOT WORK ON 32-BIT WINDOWS INSTALLS.
-You can just un-zip this and run horusbinary.exe from within the directory (after modifying the config file - see below). You will also need to download the latest payload_id_list.txt from here: https://raw.githubusercontent.com/projecthorus/horusbinary/master/payload_id_list.txt
-_
+You can just un-zip this and run horusbinary.exe from within the directory (after modifying the config file - see below). You will also need to download the latest payload_id_list.txt from here: https://raw.githubusercontent.com/projecthorus/horusbinary/master/payload_id_list.txt_
 
 Under Windows, the [Anaconda Python](https://www.anaconda.com/download/) distribution provides almost everything you need. Download and install the *Python 2.7* version of Anaconda. When installing make sure the 'Add Anaconda Python to system PATH' tickbox is checked, else the below commands will not work.
 
