@@ -1,7 +1,7 @@
 # FreeDV + Horus Binary Setup & Usage Instructions
-**Mark Jessop 2018-11-15 <vk5qi@rfhead.net>**
+**Mark Jessop 2019-06-02 <vk5qi@rfhead.net>**
 
-This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP). The first flight of this payload was on [Horus 49](http://www.areg.org.au/archives/208361), where it performed well. Future Project Horus flights will be using this mode as the primary telemetry downlink, once we sort out a few payload bugs!
+This page contains preliminary documentation for installing, configuring, and using FreeDV and the horusbinary.py script within this repository to decode MFSK Telemetry from the Project Horus [binary telemetry payloads](https://github.com/darksidelemm/RS41HUP). The first flight of this payload was on [Horus 49](http://www.areg.org.au/archives/208361), where it performed well. All flights since then have flown the MFSK telemetry.
 
 For more detail on the modulation, refer to the main [horusbinary page](https://github.com/projecthorus/horusbinary), and David Rowe's [blog post](https://www.rowetel.com/?p=6225).
 
@@ -14,7 +14,7 @@ The additions to FreeDV that allow decoding of the Horus Binary telemetry have o
 There are a few options to obtaining the latest version of FreeDV:
 
 ### Windows
-Under Windows, we have pre-built installers available here: http://rowetel.com/downloads/freedv/
+Under Windows, we have pre-built installers available here: https://rfhead.net/horus/freedv/
 
 Download the version with the highest SVN revision available, and with the architecture (win32/win64) appropriate to your system. It should work fine on Windows 7 through 10.
 
@@ -44,11 +44,11 @@ Once Anaconda is installed, grab the rest of the required dependencies by openin
 ### Linux
 Under Linux (Ubuntu/Debian) install the required packages using:
 ```
-$ sudo apt-get install git python-numpy python-pyqtgraph python-crcmod python-requests python-pip
+$ sudo apt-get install git python-crcmod python-requests python-pip sox
 ```
 Under OSX, Macports or Homebrew should be able to provide the above packages.
 
-If the python-pyqtgraph, python-crcmod and python-requests packages are not available via your package manager, you can try installing them via pip using `sudo pip install pyqtgraph crcmod requests`.
+If the python-crcmod and python-requests packages are not available via your package manager, you can try installing them via pip using `sudo pip install crcmod requests`.
 
 Once these dependencies are downloaded, you can either clone this repository using git:
 ```
@@ -83,7 +83,12 @@ Open the 'Options' dialog from Tools -> Options, and:
 Check this one carefully! If this setting is off, or the wrong port is set, you will not be able to upload packets to HabHub!
 
 ### 2.2 - Configuring the Horus Binary Uploader
-Within the horusbinary directory (which you should have downloaded or git-cloned earlier), the file `user.cfg` should be modified to reflect the callsign you wish to use when uploading data to Habitat.
+Within the horusbinary directory (which you should have downloaded or git-cloned earlier), copy the example configuration file `user.cfg.example` to `user.cfg`, i.e. (under linux):
+```
+$ cp user.cfg.example user.cfg
+```
+
+This file then needs to be modified to reflect the callsign you wish to use when uploading data to Habitat.
 Simply change the following section as appropriate:
 ```
 [user]
@@ -92,7 +97,8 @@ callsign = YOUR_CALL_HERE
 
 # Your station latitude/longitude, which will show up on tracker.habhub.org.
 # These values must be in Decimal Degree format.
-# Leave the lat/lon at 0.0 if you do not wish your station plotted on the map.
+# Leave the lat/lon at 0.0 if you do not wish your station plotted on the map,
+# or if you are uploading your position via other means (i.e. using chasemapper)
 station_lat = 0.0
 station_lon = 0.0
 # Radio/Antenna descriptions.
@@ -129,12 +135,11 @@ If you set your latitude/longitude in the configuration file, your station shoul
 ## 4 - Troubleshooting
 This binary telemetry system is very new, and while we have performed a lot of testing, there may be bugs!
 
-If you have issues installing or running the software, please contact [David](mailto:david@rowetel.com) and [myself](mailto:vk5qi@rfhead.net).
+If you have issues installing or running the software, please contact [me](mailto:vk5qi@rfhead.net).
 
 If you encounter a situation where you can hear/see a clear signal, but it does not appear to be decoding, then please get an audio recording so we can figure out what went wrong. You can capture an audio recording within FreeDV by clicking `Tools -> Start/Stop Record File - From Radio`.
 
 ### 4.1 - Debug Logs
 The horusbinary uploader writes two log files, 'telemetry.log' and 'horusb_debug.log', which are useful to us for debugging purposes. It would be appreciated if listeners of Project Horus flights e-mail both these files through to David & Mark (see above) after the flight to help evaluate the performance of the new Horus Binary modem.
-
 
 Good luck!
