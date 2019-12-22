@@ -9,14 +9,14 @@ This documentation is a counterpart to that contained within the main [README.md
 
 ## 1 - Installation of FreeDV & Dependencies
 ## 1.1 - Installation of FreeDV
-The additions to FreeDV that allow decoding of the Horus Binary telemetry have only been in place since SVN revision 3709. At the time of writing this document, most released packages of FreeDV are older than this.
+The additions to FreeDV that allow decoding of the Horus Binary telemetry have only been in place since SVN revision 3709.
 
 There are a few options to obtaining the latest version of FreeDV:
 
 ### Windows
-Under Windows, we have pre-built installers available here: https://rfhead.net/horus/freedv/
+Under Windows, you can get installers here: https://freedv.org/
 
-Download the version with the highest SVN revision available, and with the architecture (win32/win64) appropriate to your system. It should work fine on Windows 7 through 10.
+Currently (2019-12-23) the FreeDV v1.4 beta includes the HorusBinary decoder. Older versions (1.3.1) do not.
 
 ### Linux
 Under Linux, your best bet is to compile FreeDV from source. There are good instructions on how to do this available here: https://svn.code.sf.net/p/freetel/code/freedv-dev/README.txt
