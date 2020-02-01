@@ -69,7 +69,7 @@ First up, open FreeDV, and go to Tools -> Audio Config
 Within this dialog, we need to configure a 'From Radio' and 'To Speaker/Headphones' sound card:
 ![Audio Configuration](https://github.com/projecthorus/horusbinary/raw/master/doc/2_audio_config_example.png)
 
-In the screenshot above, I'm using a 'VB-Cable' output so I can get audio from a SDR-receiver application, but you could also use a regular Line-In and use audio from a USB receiver. I've set the output to my computer's speakers.
+In the screenshot above, I'm using a '[VB-Cable](https://www.vb-audio.com/Cable/)' output so I can get audio from a SDR-receiver application, but you could also use a regular Line-In and use audio from a standard single-sideband  receiver. I've set the output to my computer's speakers.
 
 The sample rates for both devices both need to be set the same (either 44100 or 48000 is fine), otherwise FreeDV will complain. Finally, in the 'Transmit' tab, set both the 'From Microphone' and 'To Radio' devices to 'none' (if they aren't set to this already).
 
