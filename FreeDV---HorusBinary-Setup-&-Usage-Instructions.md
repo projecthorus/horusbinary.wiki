@@ -23,7 +23,7 @@ Under Linux, your best bet is to compile FreeDV from source. There are good inst
 Note that the FreeDV versions that are in most distributions package repositories will not have the latest updates required to decode Horus Binary!
 
 ### OSX
-There are currently some bugs when running FreeDV under OSX which have not yet been resolved. Sorry :-(
+A disk image (DMG) for OSX is available at https://freedv.org/
 
 ## 1.2 - Horus Binary Uploader
 While FreeDV will perform the demodulation of the MFSK telemetry, we still need to upload it to the [HabHub Balloon Tracker](http://tracker.habhub.org) for it to be useful. This function is currently performed by the `horusbinary.py` Python script, contained within this repository.
