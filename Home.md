@@ -1,5 +1,8 @@
 # Project Horus's MFSK Binary Telemetry System
 
+![Horus Binary Modem FFT](https://github.com/projecthorus/horusbinary/raw/master/doc/modem_fft.jpg)
+Above: Spectrogram of the Horus Binary modem signal.
+
 ## What is it?
 This repository contains a demodulator and helper scripts for the 'Horus Binary' Multiple-Frequency-Shift-Keying (MFSK) modem, which was specifically designed to provide high reliability telemetry from High-Altitude Balloon (HAB) payloads. 
 
@@ -53,18 +56,7 @@ I intend to produce implementations for other common transmitters, such as the R
 * [David Rowe](https://rowetel.com) - david@rowetel.com
 
 
-
-## Hardware Requirements
-Both the RTTY and MFSK modes are narrow bandwidth, and can be received using a regular single-sideband (SSB) radio receiver. This could be a 'traditional' receiver (like a Icom IC-7000, Yaesu FT-817 to name but a few), or a software-defined radio receiver. The point is we need to receive the on-air signal (we usually transmit on 70cm) with an Upper-Sideband (USB) demodulator, and then get that audio into your computer.
-
-If you are using a traditional receiver, you'll likely either have some kind of audio interface for it, or will be able to connect an audio cable between it and your computer's sound card. Easy!
-
-With a RTLSDR, you will need to use software like [GQRX](http://gqrx.dk/) (Linux/OSX), [SDR#](https://airspy.com/download/), or [SDR Console](http://www.sdr-radio.com/) to perform the USB demodulation. You'll then need some kind of loop-back audio interface to present that audio as a virtual sound card. This can be done using:
-* Linux - via the snd-aloop module. Some information on this is [here](https://blog.getreu.net/_downloads/snd-aloop-device.pdf).
-* OSX - Using the [SoundFlower](https://github.com/mattingalls/Soundflower) application.
-* Windows - Use [VBCable](http://vb-audio.pagesperso-orange.fr/Cable/index.htm)
-
-You're also going to need some sort of antenna to receive the signal from the balloon payload, but I figure that's a bit out of scope for this readme!
+# To be moved to separate pages...
 
 ## Software Dependencies
 To be able to use the horusbinary.py Python script, you will need a Python interpreter and a few libraries.
