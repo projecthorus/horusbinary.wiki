@@ -17,7 +17,7 @@ A HAB telemetry payload transmitting Horus Binary format telemetry can provide p
 
 This means potentially longer decoding range, both in the air, and on the ground. The modem uses rate r=1/2 [Reed-Solomon](https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction) forward-error correction, so you'll have far less issues with failed packet decodes.
 
-The ye-olde RTTY transmitters used by many high-altitude balloon flights encode telemetry as ASCII text. This is very wasteful compared to just sending data as raw binary types. RTTY also uses [RS232](https://en.wikipedia.org/wiki/RS-232) framing, which means even more overhead. Horus Binary uses a binary packet format, which gets the basic tracking data across in just 22 bytes. Some information on the packet and framing format is [available here](https://github.com/projecthorus/horusbinary/wiki/2.1---Modem-Details).
+The ye-olde RTTY transmitters used by many high-altitude balloon flights encode telemetry as ASCII text. This is very wasteful compared to just sending data as raw binary types. RTTY also uses [RS232](https://en.wikipedia.org/wiki/RS-232) framing, which means even more overhead. Horus Binary uses a binary packet format, which gets the basic tracking data across in just 22 bytes. Some information on the packet and framing format is [available here](https://github.com/projecthorus/horusbinary/wiki/2---Modem-Details).
 
 The current Horus Binary modem uses ~1kHz of bandwidth, so can be received using conventional single-sideband receivers, just like you would do with a RTTY payload. Software-Defined Radio receivers can also be used.
 
@@ -36,16 +36,21 @@ Running Windows? It's easiest to demodulate telemetry using the FreeDV GUI. [Use
 ### Linux / OSX
 The FreeDV guide linked above is also applicable to Linux & OSX. 
 
-However, if you want to receive using a SDR, then follow the [GQRX reception guide](https://github.com/projecthorus/horusbinary/wiki/1.2---RX-Guide-using-GQRX-(Linux-OSX)).
+However, if you want to receive using a SDR, then follow the [GQRX reception guide](https://github.com/projecthorus/horusbinary/wiki/1.2---RX-Guide-using-GQRX-(Linux-and-OSX)).
 
 ### Raspberry Pi 'Headless' Setup
-It's also possible to make a 'headless' (no screen) receiver using a RTL-SDR and a Raspberry Pi (or some other small Linux machine). 
+It's also possible to make a 'headless' (no screen) receiver using a RTL-SDR and a Raspberry Pi (or some other small Linux machine). Follow [this guide](https://github.com/projecthorus/horusbinary/wiki/1.3---Raspberry-Pi-'Headless'-RX-Guide).
+
+## General Info
+There is also some general information about running the modem from the command-line [available here](https://github.com/projecthorus/horusbinary/wiki/2---Modem-Details#usage---horus-demod).
 
 ## How do I transmit it?
 Currently the 'reference platform' for Horus Binary telemetry transmission is the Vaisala RS41 radiosonde. Using [radiosonde_auto_rx](https://github.com/projecthorus/radiosonde_auto_rx) we track and recover these radiosonde and reprogram them with [our own open source firmware](https://github.com/darksidelemm/RS41HUP), which generates the Horus Binary modulation. 
 These radiosondes are launched in many places around the world, so go hunting and get your own free balloon tracker!
 
 **If you are going to fly your own payload using Horus Binary, you must get a payload ID allocated for your use. This can be done by submitting an issue or a pull request to this repository, or e-mailing me at vk5qi (at) rfhead.net**
+
+You will also need to set up a [Habitat Payload Document](https://github.com/projecthorus/horusbinary/wiki/3-Setting-up-a-Habitat-Payload-Document), so that the payload telemetry appears on the tracker.
 
 There is also some older code targeting an ATMega328 + Radiometrix MTX2 [available here](https://github.com/darksidelemm/uAvaNutBinary/tree/master/uAvaNutBinary), however this code has not been used in a long time. 
 
