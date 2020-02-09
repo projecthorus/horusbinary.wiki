@@ -53,4 +53,6 @@ rtl_fm -M raw -F9 -s 48000 -p 0 -f 434645000 | ./horus_demod -q -m binary --fsk_
 ```
 Tune 5 kHz below the expected centre frequency (i.e. 434.650 MHz - 5000 Hz = 434.645000 MHz = 434645000 Hz, as above), and make sure your dongle has a known PPM adjustment.
 
+Note the use of the `--fsk_lower` and `--fsk_upper` options. These set the limits of the FSK demodulators internal frequency estimator, and has an effect similar to a band-pass filter. The modem will only detect signals within this range. These options take frequencies in Hz, and these must be *positive* frequencies.
+
 Note that there is a [start_rtlfm.sh script](https://github.com/projecthorus/horusbinary/blob/master/start_rtlfm.sh) provided which does the calculations for the above.
