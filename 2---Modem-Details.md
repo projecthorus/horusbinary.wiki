@@ -30,3 +30,27 @@ Only RTTY telemetry with the following parameters are supported:
 * CRC: CRC16-CCITT
 
 To enable RTTY demodulation, you will need to replace `-m binary` with `-m rtty` in the supplied startup scripts.
+
+## Usage - Horus Demod
+The `horus_demod` binary accepts 48khz 16-bit signed-integer samples via stdin, and can decode either RTTY or the MFSK (binary) packets. Successfuly decoded packets are output via stdout, and debug information is provided via stderr.
+
+Suitable audio inputs could be from a sound card input, or from a SDR receiver application such as [GQRX](http://gqrx.dk/).
+
+The `horusbinary.py` python script will accept decoded packets from `horus_demod`, and upload them to the HabHub tracker, for display on a map. Uploading to Habitat can be inhibited using the `--noupload` option. The `--stdin` option tells horusbinary.py to listen for data via stdin, instead of from UDP packets as are emitted by FreeDV.
+
+We can string these applications together in the command shell using 'pipes', as follows:
+
+### Demodulating from a Sound Card
+```
+$ sox -d -r 48k -c 1 -t s16 - | ./horus_demod -m binary - - | python horusbinary.py --stdin
+```
+The above command records from the default sound device.
+
+### Demodulating using rtl_fm
+This assumes you want to use an rtl-sdr dongle on a headless Linux machine.
+```
+rtl_fm -M raw -F9 -s 48000 -p 0 -f 434645000 | ./horus_demod -q -m binary --fsk_lower=1000 --fsk_upper=10000 - - | python horusbinary.py --stdin
+```
+Tune 5 kHz below the expected centre frequency (i.e. 434.650 MHz - 5000 Hz = 434.645000 MHz = 434645000 Hz, as above), and make sure your dongle has a known PPM adjustment.
+
+Note that there is a [start_rtlfm.sh script](https://github.com/projecthorus/horusbinary/blob/master/start_rtlfm.sh) provided which does the calculations for the above.
