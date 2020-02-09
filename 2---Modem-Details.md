@@ -32,7 +32,7 @@ Only RTTY telemetry with the following parameters are supported:
 To enable RTTY demodulation, you will need to replace `-m binary` with `-m rtty` in the supplied startup scripts.
 
 ## Usage - Horus Demod
-The `horus_demod` binary accepts 48khz 16-bit signed-integer samples via stdin, and can decode either RTTY or the MFSK (binary) packets. Successfuly decoded packets are output via stdout, and debug information is provided via stderr.
+The `horus_demod` binary accepts 48khz 16-bit signed-integer samples via stdin, and can decode either RTTY or the MFSK (binary) packets. Successfuly decoded packets are output via stdout, and debug information is provided via stderr. Refer to the [GQRX RX Guide](https://github.com/projecthorus/horusbinary/wiki/1.2---RX-Guide-using-GQRX-(Linux-and-OSX)#2---software-dependencies--compilation) for dependency and compilation instructions.
 
 Suitable audio inputs could be from a sound card input, or from a SDR receiver application such as [GQRX](http://gqrx.dk/).
 
