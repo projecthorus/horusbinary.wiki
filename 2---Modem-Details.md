@@ -28,3 +28,5 @@ Only RTTY telemetry with the following parameters are supported:
 * Tone Spacing: 150 to ~1 kHz will work
 * Encoding: ASCII 7N2 (7-bit ASCII, no parity, 2 stop bits)
 * CRC: CRC16-CCITT
+
+To enable RTTY demodulation, you will need to replace `-m binary` with `-m rtty` in the supplied startup scripts.
