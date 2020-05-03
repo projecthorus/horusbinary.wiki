@@ -32,7 +32,7 @@ The 16-byte format is intended to be used as a 'last-resort' telemetry mode, for
 |7| Q9.15 | 3 | Longitude |
 |10 | uint16 | 2 | Altitude (m) |
 |12 | uint8 | 1 | Battery Voltage |
-|13 | uint8 | 1 | Flags Byte 2 |
+|13 | uint8 | 1 | Flags Byte |
 |14 | uint16 | 2 | CRC16-CCITT Checksum |
 
 ## Proposed 32 byte format (Fixed portion)
